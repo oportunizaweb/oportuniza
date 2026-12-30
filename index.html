@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Oportuniza: descubra jogos, plataformas digitais e oportunidades para ganhar recompensas pela internet.">
+<title>Oportuniza — Descubra novas oportunidades</title>
+
+<style>
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --background: #f5f7fb;
+    --surface: #ffffff;
+    --text: #172033;
+    --muted: #64748b;
+    --border: #e5eaf2;
+    --green: #16a34a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 17px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--text);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+.hero {
+    background: linear-gradient(135deg, #173b8f, #2563eb);
+    color: white;
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 760px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #dbeafe;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: white;
+    color: var(--primary-dark);
+    padding: 13px 25px;
+    border-radius: 9px;
+    font-weight: 700;
+}
+
+.hero-button:hover {
+    background: #eff6ff;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 22px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.search-box,
+.category-select {
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box {
+    flex: 1;
+    min-width: 220px;
+}
+
+.category-select {
+    min-width: 180px;
+}
+
+.search-box:focus,
+.category-select:focus {
+    border-color: var(--primary);
+}
+
+.platform-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.platform-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 23px;
+    display: flex;
+    flex-direction: column;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.platform-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(20, 40, 80, .08);
+}
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 13px;
+    background: #eff6ff;
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 17px;
+}
+
+.card-category {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+    margin-bottom: 7px;
+}
+
+.platform-card h3 {
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.platform-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.card-button {
+    display: block;
+    text-align: center;
+    background: var(--primary);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.card-button:hover {
+    background: var(--primary-dark);
+}
+
+.empty-message {
+    display: none;
+    text-align: center;
+    color: var(--muted);
+    padding: 35px;
+    grid-column: 1 / -1;
+}
+
+.info-section {
+    background: white;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.info-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.info-content h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.info-content p {
+    color: var(--muted);
+    margin-bottom: 13px;
+}
+
+.notice {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 25px;
+    color: #1e40af;
+    font-size: 14px;
+}
+
+footer {
+    background: #111827;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+footer p {
+    color: #9ca3af;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+@media (max-width: 800px) {
+    .platform-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    nav {
+        gap: 17px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .platform-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 45px 18px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .category-select {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="#" class="logo">Opor<span>tuniza</span></a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#plataformas">Plataformas</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>Descubra novas oportunidades na internet</h1>
+        <p>
+            Conheça jogos, plataformas digitais e aplicativos
+            que oferecem experiências e possibilidades de recompensas.
+        </p>
+        <a href="#plataformas" class="hero-button">Explorar plataformas</a>
+    </div>
+</section>
+
+<section class="container" id="plataformas">
+
+    <div class="section-heading">
+        <h2>Explore as plataformas</h2>
+        <p>Encontre opções e descubra como cada uma funciona.</p>
+    </div>
+
+    <div class="filters">
+        <input
+            type="search"
+            id="search"
+            class="search-box"
+            placeholder="Pesquisar plataforma..."
+            aria-label="Pesquisar plataforma"
+        >
+
+        <select id="category" class="category-select" aria-label="Filtrar categoria">
+            <option value="todas">Todas as categorias</option>
+            <option value="jogos">Jogos</option>
+            <option value="pesquisas">Pesquisas remuneradas</option>
+            <option value="carteiras">Carteiras digitais</option>
+        </select>
+    </div>
+
+    <div class="platform-grid" id="platformGrid">
+
+        <article class="platform-card" data-category="carteiras">
+            <div class="card-icon">Z</div>
+            <span class="card-category">Carteira digital</span>
+            <h3>ZBD</h3>
+            <p>
+                Conheça a carteira digital ZBD, que utiliza a tecnologia
+                Bitcoin Lightning Network e oferece recursos relacionados
+                a pagamentos e jogos.
+            </p>
+            <a class="card-button" href="https://zbd.gg/" target="_blank" rel="noopener noreferrer">
+                Conhecer plataforma
+            </a>
+        </article>
+
+        <article class="platform-card" data-category="pesquisas">
+            <div class="card-icon">P</div>
+            <span class="card-category">Pesquisas remuneradas</span>
+            <h3>Prime Opinion</h3>
+            <p>
+                Plataforma de pesquisas online na qual os participantes
+                podem receber recompensas por responder questionários
+                disponíveis em sua conta.
+            </p>
+            <a class="card-button" href="https://www.primeopinion.com/" target="_blank" rel="noopener noreferrer">
+                Conhecer plataforma
+            </a>
+        </article>
+
+        <article class="platform-card" data-category="jogos">
+            <div class="card-icon">S</div>
+            <span class="card-category">Jogo</span>
+            <h3>Subterra</h3>
+            <p>
+                Explore o Subterra, conheça sua proposta e descubra
+                como funciona a experiência oferecida pelo jogo.
+            </p>
+            <a class="card-button" href="https://subterra.run/i/53138E26" target="_blank" rel="noopener noreferrer">
+                Conhecer e participar
+            </a>
+        </article>
+
+        <div class="empty-message" id="emptyMessage">
+            Nenhuma plataforma encontrada.
+        </div>
+
+    </div>
+</section>
+
+<section class="info-section" id="sobre">
+    <div class="container">
+        <div class="info-content">
+            <h2>Sobre o Oportuniza</h2>
+            <p>
+                O Oportuniza é um portal informativo criado para apresentar
+                jogos, aplicativos e plataformas digitais que podem oferecer
+                recompensas ou outras oportunidades pela internet.
+            </p>
+            <p>
+                Nosso objetivo é facilitar a descoberta dessas plataformas,
+                reunindo informações e links em um só lugar.
+            </p>
+
+            <div class="notice">
+                <strong>Transparência:</strong>
+                alguns links podem ser de indicação. Isso significa que
+                podemos receber uma comissão ou benefício caso você se
+                cadastre ou participe por meio deles, sem custo adicional
+                necessariamente. Resultados e recompensas não são garantidos.
+                Cada plataforma possui suas próprias regras e condições.
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <strong>Oportuniza</strong>
+    <p>Descubra. Explore. Aproveite as oportunidades.</p>
+    <p>© <span id="year"></span> Oportuniza. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+const searchInput = document.getElementById("search");
+const categorySelect = document.getElementById("category");
+const cards = document.querySelectorAll(".platform-card");
+const emptyMessage = document.getElementById("emptyMessage");
+
+function filterPlatforms() {
+    const search = searchInput.value.toLowerCase().trim();
+    const category = categorySelect.value;
+
+    let visible = 0;
+
+    cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        const cardCategory = card.dataset.category;
+
+        const matchesSearch = text.includes(search);
+        const matchesCategory =
+            category === "todas" || cardCategory === category;
+
+        const show = matchesSearch && matchesCategory;
+
+        card.style.display = show ? "flex" : "none";
+
+        if (show) visible++;
+    });
+
+    emptyMessage.style.display = visible === 0 ? "block" : "none";
+}
+
+searchInput.addEventListener("input", filterPlatforms);
+categorySelect.addEventListener("change", filterPlatforms);
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
