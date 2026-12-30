@@ -59,9 +59,17 @@ document.addEventListener("DOMContentLoaded", function () {
             logo.classList.add("prime-logo");
         }
 
-        logo.textContent =
-            platformIcons[platform.id] ||
-            platform.name.charAt(0).toUpperCase();
+        if (platform.image) {
+            const img = document.createElement("img");
+            img.src = platform.image;
+            img.alt = platform.name;
+            img.className = "platform-logo-img";
+            logo.appendChild(img);
+        } else {
+            logo.textContent =
+                platformIcons[platform.id] ||
+                platform.name.charAt(0).toUpperCase();
+        }
 
         const tag = document.createElement("span");
         tag.className = "platform-tag";
