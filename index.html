@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -27,7 +28,6 @@
                 <a href="#inicio">Início</a>
                 <a href="#categorias">Categorias</a>
                 <a href="#oportunidades">Oportunidades</a>
-                <a href="ofertas/index.html">Ofertas</a>
                 <a href="#sobre">Sobre</a>
             </nav>
 
@@ -37,6 +37,7 @@
 
         </div>
     </header>
+
 
     <main>
 
@@ -121,6 +122,7 @@
 
         </section>
 
+
         <!-- CATEGORIAS -->
 
         <section class="categories section" id="categorias">
@@ -184,6 +186,7 @@
 
         </section>
 
+
         <!-- OPORTUNIDADES -->
 
         <section class="opportunities section" id="oportunidades">
@@ -191,27 +194,18 @@
             <div class="container">
 
                 <div class="section-heading opportunities-heading">
+
                     <div>
                         <span class="eyebrow">SELEÇÃO OPORTUNIZA</span>
                         <h2>Oportunidades em destaque</h2>
                         <p>
-                            Conheça algumas plataformas selecionadas para você.
+                            Conheça algumas plataformas que podem oferecer
+                            recompensas ou outras possibilidades de ganhos.
                         </p>
                     </div>
+
                 </div>
 
-                <div class="platform-grid" id="featuredGrid"></div>
-
-                <div class="section-heading opportunities-heading">
-                    <div>
-                        <span class="eyebrow">EXPLORE</span>
-                        <h2>Todas as oportunidades</h2>
-                        <p>
-                            Explore nosso catálogo completo de plataformas.
-                            Utilize a pesquisa e os filtros para encontrar o que procura.
-                        </p>
-                    </div>
-                </div>
 
                 <div class="search-area">
 
@@ -228,13 +222,72 @@
                         <option value="pesquisas">Pesquisas online</option>
                         <option value="jogos">Jogos e aplicativos</option>
                         <option value="trabalho">Trabalho online</option>
-                        <option value="indicacoes">Indicações</option>
                         <option value="cripto">Criptomoedas</option>
                     </select>
 
                 </div>
 
-                <div class="platform-grid" id="platformGrid"></div>
+
+                <div class="platform-grid" id="platformGrid">
+
+                    <!-- ZBD -->
+
+                    <article class="platform-card" data-category="carteiras cripto">
+
+                        <div class="platform-top">
+                            <div class="platform-logo zbd-logo">Z</div>
+                            <span class="platform-tag">Carteira digital</span>
+                        </div>
+
+                        <h3>ZBD</h3>
+
+                        <p>
+                            Carteira digital que utiliza a Lightning Network
+                            do Bitcoin e oferece recursos de recompensas
+                            em jogos e aplicativos participantes.
+                        </p>
+
+                        <div class="platform-info">
+                            <span>₿ Bitcoin</span>
+                            <span>📱 Aplicativo</span>
+                        </div>
+
+                        <a href="zbd/index.html" class="platform-button">
+                            Conhecer plataforma
+                        </a>
+
+                    </article>
+
+
+                    <!-- PRIME OPINION -->
+
+                    <article class="platform-card" data-category="pesquisas">
+
+                        <div class="platform-top">
+                            <div class="platform-logo prime-logo">P</div>
+                            <span class="platform-tag">Pesquisas online</span>
+                        </div>
+
+                        <h3>Prime Opinion</h3>
+
+                        <p>
+                            Plataforma de pesquisas remuneradas que permite
+                            participar de questionários e acumular pontos
+                            para resgatar recompensas disponíveis.
+                        </p>
+
+                        <div class="platform-info">
+                            <span>📋 Pesquisas</span>
+                            <span>🎁 Recompensas</span>
+                        </div>
+
+                        <a href="prime-opinion/index.html" class="platform-button">
+                            Conhecer plataforma
+                        </a>
+
+                    </article>
+
+                </div>
 
                 <p class="empty-results" id="emptyResults" hidden>
                     Nenhuma plataforma encontrada.
@@ -243,6 +296,7 @@
             </div>
 
         </section>
+
 
         <!-- SOBRE -->
 
@@ -277,6 +331,7 @@
 
         </section>
 
+
         <!-- TRANSPARÊNCIA -->
 
         <section class="transparency section">
@@ -309,6 +364,7 @@
 
     </main>
 
+
     <!-- RODAPÉ -->
 
     <footer class="footer">
@@ -324,9 +380,17 @@
                 Descubra oportunidades. Explore possibilidades.
             </p>
 
-            <div class="footer-links">
-                <a href="ofertas/index.html">Ofertas</a>
+            <div class="footer-bottom">
+                © 2026 Oportuniza. Todos os direitos reservados.
             </div>
 
-            <div class="footer-bottom">
-                © 2026 Oportuniza
+        </div>
+
+    </footer>
+
+
+    <script src="js/platforms.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
