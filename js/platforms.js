@@ -41,5 +41,15 @@ const platforms = [
         tags: ["Ofertas", "Promoção"],
         page: "ofertas/index.html",
         featured: true
-    }
+    },
+    {
+    id: "aerhold",
+    name: "AERHOLD",
+    category: "jogos",
+    description:
+        "Jogo de construção de cidades em ilhas flutuantes. Construa edifícios, complete missões, visite outras ilhas e acumule AERH.",
+    tags: ["Jogo", "Construção", "Ilhas flutuantes", "AERH"],
+    page: "aerhold/index.html",
+    featured: false
+}
 ];
