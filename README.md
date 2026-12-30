@@ -24,7 +24,7 @@ O visitante pode:
 
 **O portal não exige cadastro ou login.** Não possui contas de usuários nem sistema próprio de pagamentos.
 
-## 📂 Estrutura do projeto
+## 📂 Estrutura do projeto:
 
 ```text
 oportuniza/
