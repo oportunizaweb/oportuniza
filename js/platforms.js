@@ -34,10 +34,10 @@ const platforms = [
     },
         {
         id: "ofertas",
-        name: "ofertas",
+        name: "Ofertas",
         category: "ofertas",
         description:
-            "Jogo online que oferece uma experiência de exploração e oportunidades de recompensas.",
+            "Produtos selecionados com ofertas para suas compras online.",
         tags: ["Ofertas", "Promoção"],
         page: "ofertas/index.html",
         featured: true
