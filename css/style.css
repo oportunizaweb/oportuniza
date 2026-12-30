@@ -882,3 +882,8 @@ select {
     border-radius: 13px;
     display: block;
 }
+
+.platform-logo-img.logo-contain, .detail-brand-img.brand-contain img {
+    object-fit: contain;
+    background: #ffffff;
+}

@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const img = document.createElement("img");
             img.src = platform.image;
             img.alt = platform.name;
-            img.className = "platform-logo-img";
+            img.className = "platform-logo-img" + (platform.id === "prime-opinion" ? " logo-contain" : "");
             logo.appendChild(img);
         } else {
             logo.textContent =
