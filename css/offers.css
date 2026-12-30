@@ -1,0 +1,197 @@
+```css
+/* ========================================
+   OPORTUNIZA - ESTILOS DA PÁGINA OFERTAS
+   ======================================== */
+
+.offers-hero {
+    background: var(--light);
+    padding: 85px 0;
+    text-align: center;
+}
+
+.offers-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.offers-hero h1 {
+    color: var(--dark);
+    font-size: clamp(30px, 5vw, 44px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.offers-hero p {
+    color: var(--text);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.offers-section {
+    background: var(--white);
+}
+
+.offers-heading {
+    margin-bottom: 28px;
+}
+
+.offers-heading h2 {
+    color: var(--dark);
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.offers-heading p {
+    color: var(--text);
+}
+
+.offers-controls {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.offers-controls input,
+.offers-controls select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--dark);
+    font-size: 15px;
+    outline: none;
+}
+
+.offers-controls input:focus,
+.offers-controls select:focus {
+    border-color: var(--primary);
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(23, 32, 51, 0.08);
+}
+
+.product-image {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    padding: 15px;
+    background: #fff;
+}
+
+.product-content {
+    padding: 18px;
+}
+
+.product-category {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.product-card h3 {
+    color: var(--dark);
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+.product-description {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.product-price {
+    color: var(--secondary);
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.product-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.product-button:hover {
+    background: var(--primary-dark);
+}
+
+.products-empty {
+    color: var(--text);
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.affiliate-notice {
+    background: var(--light);
+    padding: 25px 0;
+}
+
+.affiliate-notice p {
+    color: var(--text);
+    font-size: 13px;
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .offers-hero {
+        padding: 60px 0;
+    }
+
+    .offers-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+}
+```
