@@ -31,5 +31,15 @@ const platforms = [
         tags: ["Jogo", "Exploração", "Recompensas"],
         page: "subterra/index.html",
         featured: true
+    },
+        {
+        id: "ofertas",
+        name: "ofertas",
+        category: "ofertas",
+        description:
+            "Jogo online que oferece uma experiência de exploração e oportunidades de recompensas.",
+        tags: ["Ofertas", "Promoção"],
+        page: "ofertas/index.html",
+        featured: true
     }
 ];
