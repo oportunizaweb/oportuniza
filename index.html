@@ -133,3 +133,164 @@
                         <h2>Encontre sua oportunidade</h2>
                         <p>
                            
+                        Escolha uma categoria para ver as plataformas relacionadas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="category-grid">
+                    <a class="category-card" href="#oportunidades" data-category="jogos">
+                        <span class="category-icon">🎮</span>
+                        <h3>Jogos e aplicativos</h3>
+                        <p>Jogos e apps que oferecem recompensas por jogar e completar tarefas.</p>
+                    </a>
+                    <a class="category-card" href="#oportunidades" data-category="pesquisas">
+                        <span class="category-icon">📝</span>
+                        <h3>Pesquisas online</h3>
+                        <p>Plataformas de pesquisas remuneradas para responder pelo celular ou computador.</p>
+                    </a>
+                    <a class="category-card" href="#oportunidades" data-category="carteiras">
+                        <span class="category-icon">👛</span>
+                        <h3>Carteiras digitais</h3>
+                        <p>Carteiras para guardar, receber e usar seu dinheiro e recompensas.</p>
+                    </a>
+                    <a class="category-card" href="#oportunidades" data-category="trabalho">
+                        <span class="category-icon">💻</span>
+                        <h3>Trabalho online</h3>
+                        <p>Plataformas de trabalho e tarefas pela internet.</p>
+                    </a>
+                    <a class="category-card" href="#oportunidades" data-category="indicacoes">
+                        <span class="category-icon">🤝</span>
+                        <h3>Indicações</h3>
+                        <p>Programas de indicação que recompensam por convidar outras pessoas.</p>
+                    </a>
+                    <a class="category-card" href="#oportunidades" data-category="cripto">
+                        <span class="category-icon">₿</span>
+                        <h3>Criptomoedas</h3>
+                        <p>Plataformas relacionadas a Bitcoin e outras criptomoedas.</p>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DESTAQUES -->
+
+        <section class="opportunities section" id="destaques">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">DESTAQUES</span>
+                        <h2>Oportunidades em destaque</h2>
+                        <p>Plataformas selecionadas para você conhecer primeiro.</p>
+                    </div>
+                </div>
+                <div class="platform-grid" id="featuredGrid"></div>
+            </div>
+        </section>
+
+        <!-- TODAS AS OPORTUNIDADES -->
+
+        <section class="opportunities section" id="oportunidades">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">CATÁLOGO</span>
+                        <h2>Todas as oportunidades</h2>
+                        <p>Pesquise pelo nome ou escolha uma categoria para ver as plataformas.</p>
+                    </div>
+                </div>
+
+                <div class="search-area">
+                    <input type="search" id="searchInput" placeholder="Pesquisar plataforma..." aria-label="Pesquisar plataforma">
+                    <select id="categoryFilter" aria-label="Filtrar por categoria">
+                        <option value="todas">Todas as categorias</option>
+                        <option value="jogos">Jogos e aplicativos</option>
+                        <option value="pesquisas">Pesquisas online</option>
+                        <option value="carteiras">Carteiras digitais</option>
+                        <option value="trabalho">Trabalho online</option>
+                        <option value="indicacoes">Indicações</option>
+                        <option value="cripto">Criptomoedas</option>
+                    </select>
+                </div>
+
+                <div class="platform-grid" id="platformGrid"></div>
+
+                <p class="empty-results" id="emptyResults" hidden>
+                    Nenhuma oportunidade encontrada. Tente outra pesquisa ou categoria.
+                </p>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+
+        <section class="about section" id="sobre">
+            <div class="container about-content">
+                <span class="about-icon">💡</span>
+                <div>
+                    <span class="eyebrow">SOBRE</span>
+                    <h2>Sobre o Oportuniza</h2>
+                    <p>
+                        O Oportuniza reúne informações sobre plataformas, aplicativos e
+                        serviços que oferecem oportunidades de recompensas ou renda pela
+                        internet. Aqui você conhece cada opção, entende como funciona e
+                        acessa a plataforma diretamente pelo link indicado.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRANSPARÊNCIA -->
+
+        <section class="transparency section" id="transparencia">
+            <div class="container transparency-content">
+                <span class="transparency-icon">ℹ️</span>
+                <div>
+                    <h3>Transparência</h3>
+                    <p>
+                        Algumas páginas deste site contêm links de indicação ou de
+                        afiliado. Ao se cadastrar ou comprar por esses links, o Oportuniza
+                        poderá receber uma comissão ou recompensa, sem custo adicional
+                        para você. Ganhos não são garantidos: cada plataforma possui suas
+                        próprias regras, valores e condições. Leia sempre as regras da
+                        plataforma antes de participar.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-icon">O</span>
+                <span>oportuniza</span>
+            </a>
+            <p>Descubra oportunidades e plataformas para ganhar recompensas pela internet.</p>
+            <nav class="navigation">
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#oportunidades">Oportunidades</a>
+                <a href="#sobre">Sobre</a>
+            </nav>
+        </div>
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Oportuniza. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/platforms.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        document.querySelectorAll("[data-category]").forEach(function (card) {
+            card.addEventListener("click", function () {
+                var filter = document.getElementById("categoryFilter");
+                filter.value = card.dataset.category;
+                filter.dispatchEvent(new Event("change"));
+            });
+        });
+    </script>
+</body>
+</html>
