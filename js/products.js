@@ -122,6 +122,156 @@ const products = [
         image: "https://http2.mlstatic.com/D_NQ_NP_807514-MLA100005492675_122025-O.webp",
         link: "https://meli.la/1NcPv4V",
         featured: true
+    },
+    {
+        id: "tecnologia-1",
+        name: "Fone De Ouvido Bluetooth Headset Regulável Sem Fio Dobrável",
+        category: "tecnologia",
+        description: "Nota 4.7 e +10mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 28,49",
+        image: "",
+        link: "https://meli.la/21XPhZd",
+        featured: false
+    },
+    {
+        id: "tecnologia-2",
+        name: "Fone Ouvido Bluetooth 5.1 Wireless Alta Definição Coolmusic",
+        category: "tecnologia",
+        description: "Nota 4.6 e +50mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 24,99",
+        image: "",
+        link: "https://meli.la/23sKEBk",
+        featured: false
+    },
+    {
+        id: "tecnologia-3",
+        name: "Fone Bluetooth 5.3 Davely D981 Tws Com Microfone E Bateria 24h",
+        category: "tecnologia",
+        description: "Nota 4.7 e +50mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 24,24",
+        image: "",
+        link: "https://meli.la/1vJRHHx",
+        featured: false
+    },
+    {
+        id: "tecnologia-4",
+        name: "Caixa De Som Inteligente Alaxe Luz Led Colorida Bluetooth",
+        category: "tecnologia",
+        description: "Nota 4.5 e +10mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 67,80",
+        image: "",
+        link: "https://meli.la/2Q6tU3p",
+        featured: false
+    },
+    {
+        id: "tecnologia-5",
+        name: "Caixa De Som Bluetooth 5.1 40w Resistente Água Ipx6",
+        category: "tecnologia",
+        description: "Nota 4.7 e +5mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 109,29",
+        image: "",
+        link: "https://meli.la/1zT6Kqy",
+        featured: false
+    },
+    {
+        id: "casa-6",
+        name: "Jogo De Jantar 12 Peças Com Pratos Egípcios E Taças Diamond",
+        category: "casa",
+        description: "+1000 vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 66,99",
+        image: "",
+        link: "https://meli.la/1292EaN",
+        featured: false
+    },
+    {
+        id: "casa-7",
+        name: "Cobre leito matelado Queen Laura Enxovais dupla face leve confortável cor rose",
+        category: "casa",
+        description: "Nota 4.5 e +50mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 45,90",
+        image: "",
+        link: "https://meli.la/2WSfouP",
+        featured: false
+    },
+    {
+        id: "casa-8",
+        name: "Kit 3 Cestos Organizadores De Bambu Multiuso Com Forro Cor Branco",
+        category: "casa",
+        description: "Nota 4.8 e +50mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 39,90",
+        image: "",
+        link: "https://meli.la/1hPE7rG",
+        featured: false
+    },
+    {
+        id: "casa-9",
+        name: "Kit 5 Prateleira Banheiro Suporte Porta Shampoo E Sabonete",
+        category: "casa",
+        description: "Nota 4.5 e +5mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 39,90",
+        image: "",
+        link: "https://meli.la/1rdmWvE",
+        featured: false
+    },
+    {
+        id: "casa-10",
+        name: "Jogo De Potes De Vidro Canelado Com Tampa Para Mantimentos",
+        category: "casa",
+        description: "Nota 4.4 e +1000 vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 33,90",
+        image: "",
+        link: "https://meli.la/1mu3qAH",
+        featured: false
+    },
+    {
+        id: "moda-11",
+        name: "Vestido Social Alfaiataria Amarração Lateral Elegante Festa",
+        category: "moda",
+        description: "Nota 4.5 e +1000 vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 69,99",
+        image: "",
+        link: "https://meli.la/2xcMnVP",
+        featured: false
+    },
+    {
+        id: "moda-12",
+        name: "Bermuda Linho Masculino Praia Verão Short Curto Hugo Jobs",
+        category: "moda",
+        description: "Nota 4.6 e +1000 vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 31,90",
+        image: "",
+        link: "https://meli.la/1NoGdr7",
+        featured: false
+    },
+    {
+        id: "moda-13",
+        name: "Kit 4 Blusa Nula Manga Feminina Elegante Franzido Assimétrico",
+        category: "moda",
+        description: "Nota 4.7 e +10mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 68,90",
+        image: "",
+        link: "https://meli.la/2pvQ61W",
+        featured: false
+    },
+    {
+        id: "moda-14",
+        name: "Top Puma Original Feminino Alta Sustentação Academia Fitness",
+        category: "moda",
+        description: "+250mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 45,99",
+        image: "",
+        link: "https://meli.la/2LzKCjv",
+        featured: false
+    },
+    {
+        id: "moda-15",
+        name: "Camisa Social Gola Padre Masculina Verão Aspecto Linho",
+        category: "moda",
+        description: "Nota 4.7 e +50mil vendidos. Preço conferido em 30/12/2026, pode mudar.",
+        price: "R$ 73,90",
+        image: "",
+        link: "https://meli.la/2eoL9np",
+        featured: false
     }
 
 ];
