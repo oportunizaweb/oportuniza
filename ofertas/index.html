@@ -1,1 +1,115 @@
 
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ofertas | Oportuniza</title>
+
+    <meta name="description" content="Encontre ofertas de produtos de tecnologia, casa, moda, beleza e games no Oportuniza.">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/offers.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navigation">
+            <a href="../index.html" class="logo">Oportuniza</a>
+
+            <nav>
+                <a href="../index.html">Início</a>
+                <a href="../index.html#categories">Categorias</a>
+                <a href="../index.html#opportunities">Oportunidades</a>
+                <a href="index.html" class="active">Ofertas</a>
+            </nav>
+
+            <a href="../index.html" class="nav-button">
+                Voltar ao início
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="offers-hero">
+            <div class="container">
+                <span class="offers-label">OFERTAS E PRODUTOS</span>
+
+                <h1>Encontre ofertas e descubra produtos</h1>
+
+                <p>
+                    Confira produtos selecionados em diferentes categorias
+                    e encontre oportunidades para suas compras.
+                </p>
+            </div>
+        </section>
+
+        <section class="section offers-section">
+            <div class="container">
+
+                <div class="offers-heading">
+                    <div>
+                        <h2>Explore as ofertas</h2>
+                        <p>Pesquise produtos ou escolha uma categoria.</p>
+                    </div>
+                </div>
+
+                <div class="offers-controls">
+
+                    <input
+                        type="search"
+                        id="productSearch"
+                        placeholder="Buscar produto..."
+                        aria-label="Buscar produto"
+                    >
+
+                    <select id="productCategory" aria-label="Filtrar por categoria">
+                        <option value="todas">Todas as categorias</option>
+                        <option value="mais-vendidos">Mais vendidos</option>
+                        <option value="tecnologia">Tecnologia</option>
+                        <option value="casa">Casa</option>
+                        <option value="moda">Moda</option>
+                        <option value="beleza">Beleza</option>
+                        <option value="games">Games e acessórios</option>
+                    </select>
+
+                </div>
+
+                <div id="productsGrid" class="products-grid"></div>
+
+                <p id="productsEmpty" class="products-empty" hidden>
+                    Nenhum produto encontrado.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="affiliate-notice">
+            <div class="container">
+                <p>
+                    Alguns links desta página podem ser links de afiliados.
+                    Isso significa que o Oportuniza poderá receber uma comissão
+                    caso você realize uma compra por meio deles, sem custo
+                    adicional para você.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Oportuniza. Todos os direitos reservados.</p>
+            <a href="../index.html">Voltar ao início</a>
+        </div>
+    </footer>
+
+    <script src="../js/products.js"></script>
+    <script src="../js/offers.js"></script>
+
+</body>
+</html>
+```
