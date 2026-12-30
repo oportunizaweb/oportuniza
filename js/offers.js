@@ -1,4 +1,3 @@
-```javascript
 document.addEventListener("DOMContentLoaded", function () {
 
     const searchInput = document.getElementById("productSearch");
@@ -129,4 +128,3 @@ document.addEventListener("DOMContentLoaded", function () {
     filterProducts();
 
 });
-```
