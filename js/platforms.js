@@ -18,5 +18,13 @@ const platforms = [
             "Plataforma de pesquisas remuneradas que permite participar de questionários e acumular pontos para resgatar recompensas disponíveis.",
         tags: ["Pesquisas", "Pontos", "Recompensas"],
         page: "prime-opinion/index.html"
-    }
+    },
+    {
+    id: "subterra",
+    name: "Subterra",
+    category: "jogos",
+    description: "Jogo online que oferece uma experiência de exploração e oportunidades de recompensas.",
+    tags: ["Jogo", "Exploração", "Recompensas"],
+    page: "subterra/index.html"
+}
 ];
