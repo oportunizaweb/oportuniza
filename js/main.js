@@ -32,20 +32,19 @@ document.addEventListener("DOMContentLoaded", function () {
         "prime-opinion": "P"
     };
 
-    // Verifica o arquivo platforms.js
+    // Verifica platforms.js
     if (typeof platforms === "undefined" || !Array.isArray(platforms)) {
         console.error("Não foi possível carregar platforms.js.");
         return;
     }
 
-    // Cria um cartão de plataforma
+    // Cria cartão
     function createPlatformCard(platform) {
 
         const card = document.createElement("article");
         card.className = "platform-card";
         card.dataset.category = platform.category || "";
 
-        // Parte superior
         const top = document.createElement("div");
         top.className = "platform-top";
 
@@ -74,15 +73,12 @@ document.addEventListener("DOMContentLoaded", function () {
         top.appendChild(logo);
         top.appendChild(tag);
 
-        // Nome
         const name = document.createElement("h3");
         name.textContent = platform.name;
 
-        // Descrição
         const description = document.createElement("p");
         description.textContent = platform.description;
 
-        // Etiquetas
         const info = document.createElement("div");
         info.className = "platform-info";
 
@@ -94,13 +90,11 @@ document.addEventListener("DOMContentLoaded", function () {
             });
         }
 
-        // Botão
         const button = document.createElement("a");
         button.className = "platform-button";
         button.textContent = "Conhecer plataforma";
         button.href = platform.page || "#";
 
-        // Monta o cartão
         card.appendChild(top);
         card.appendChild(name);
         card.appendChild(description);
@@ -110,7 +104,7 @@ document.addEventListener("DOMContentLoaded", function () {
         return card;
     }
 
-    // Cria os quatro destaques
+    // Exibe somente os quatro destaques
     function renderFeatured() {
 
         featuredGrid.innerHTML = "";
@@ -127,18 +121,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-    // Cria todas as oportunidades
-    function renderPlatforms() {
-
-        platformGrid.innerHTML = "";
-
-        platforms.forEach(function (platform) {
-            platformGrid.appendChild(createPlatformCard(platform));
-        });
-
-    }
-
-    // Pesquisa e filtros do catálogo completo
+    // Pesquisa e filtros
     function filterPlatforms() {
 
         const searchText = searchInput.value
@@ -147,45 +130,56 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const selectedCategory = categoryFilter.value;
 
-        const platformCards = Array.from(
-            platformGrid.querySelectorAll(".platform-card")
-        );
+        const hasSearch = searchText.length > 0;
+        const hasCategory = selectedCategory !== "todas";
+
+        // Limpa resultados anteriores
+        platformGrid.innerHTML = "";
+
+        // Sem pesquisa ou categoria, não mostra cartões
+        if (!hasSearch && !hasCategory) {
+            if (emptyResults) {
+                emptyResults.hidden = true;
+            }
+            return;
+        }
 
         let visibleCount = 0;
 
-        platformCards.forEach(function (card) {
+        platforms.forEach(function (platform) {
 
-            const name =
-                card.querySelector("h3")?.textContent.toLowerCase() || "";
+            const name = (platform.name || "").toLowerCase();
 
             const description =
-                card.querySelector("p")?.textContent.toLowerCase() || "";
+                (platform.description || "").toLowerCase();
 
-            const categories =
-                (card.dataset.category || "").toLowerCase();
-
-            const tags =
-                card.querySelector(".platform-info")?.textContent.toLowerCase() || "";
+            const tags = Array.isArray(platform.tags)
+                ? platform.tags.join(" ").toLowerCase()
+                : "";
 
             const matchesSearch =
+                !hasSearch ||
                 name.includes(searchText) ||
                 description.includes(searchText) ||
                 tags.includes(searchText);
 
             const matchesCategory =
-                selectedCategory === "todas" ||
-                categories.split(/\s+/).includes(selectedCategory);
+                !hasCategory ||
+                platform.category === selectedCategory;
 
-            const shouldShow = matchesSearch && matchesCategory;
+            if (matchesSearch && matchesCategory) {
 
-            card.hidden = !shouldShow;
+                platformGrid.appendChild(
+                    createPlatformCard(platform)
+                );
 
-            if (shouldShow) {
                 visibleCount++;
+
             }
 
         });
 
+        // Mensagem quando não encontrar resultados
         if (emptyResults) {
             emptyResults.hidden = visibleCount !== 0;
         }
@@ -194,8 +188,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Inicialização
     renderFeatured();
-    renderPlatforms();
-    filterPlatforms();
+
+    // Catálogo começa vazio
+    platformGrid.innerHTML = "";
 
     // Eventos
     searchInput.addEventListener("input", filterPlatforms);
