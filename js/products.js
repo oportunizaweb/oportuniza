@@ -129,7 +129,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.7 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 28,49",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_909186-MLA120312476131_102026-O.webp",
         link: "https://meli.la/21XPhZd",
         featured: false
     },
@@ -139,7 +139,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.6 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 24,99",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_960127-MLA109738568733_032026-O.webp",
         link: "https://meli.la/23sKEBk",
         featured: false
     },
@@ -149,7 +149,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.7 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 24,24",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_891213-MLA99600579468_122025-O.webp",
         link: "https://meli.la/1vJRHHx",
         featured: false
     },
@@ -159,7 +159,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.5 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 67,80",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_689777-MLB119451171478_112026-O.webp",
         link: "https://meli.la/2Q6tU3p",
         featured: false
     },
@@ -169,7 +169,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.7 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 109,29",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_886050-MLB107998917732_032026-O.webp",
         link: "https://meli.la/1zT6Kqy",
         featured: false
     },
@@ -179,7 +179,7 @@ const products = [
         category: "casa",
         description: "+1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 66,99",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_635293-MLB122300631487_112026-O.webp",
         link: "https://meli.la/1292EaN",
         featured: false
     },
@@ -189,7 +189,7 @@ const products = [
         category: "casa",
         description: "Nota 4.5 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 45,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_694961-MLA109600192280_042026-O.webp",
         link: "https://meli.la/2WSfouP",
         featured: false
     },
@@ -199,7 +199,7 @@ const products = [
         category: "casa",
         description: "Nota 4.8 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 39,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_878298-MLA123989610123_122026-O.webp",
         link: "https://meli.la/1hPE7rG",
         featured: false
     },
@@ -209,7 +209,7 @@ const products = [
         category: "casa",
         description: "Nota 4.5 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 39,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_790838-MLB110222905623_042026-O.webp",
         link: "https://meli.la/1rdmWvE",
         featured: false
     },
@@ -219,7 +219,7 @@ const products = [
         category: "casa",
         description: "Nota 4.4 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 33,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_897199-MLB115750483166_092026-O.webp",
         link: "https://meli.la/1mu3qAH",
         featured: false
     },
@@ -229,7 +229,7 @@ const products = [
         category: "moda",
         description: "Nota 4.5 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 69,99",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_927964-MLB111158564067_052026-O.webp",
         link: "https://meli.la/2xcMnVP",
         featured: false
     },
@@ -239,7 +239,7 @@ const products = [
         category: "moda",
         description: "Nota 4.6 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 31,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_616249-MLB83253099315_032025-O.webp",
         link: "https://meli.la/1NoGdr7",
         featured: false
     },
@@ -249,7 +249,7 @@ const products = [
         category: "moda",
         description: "Nota 4.7 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 68,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_887354-MLB120429305277_102026-O.webp",
         link: "https://meli.la/2pvQ61W",
         featured: false
     },
@@ -259,7 +259,7 @@ const products = [
         category: "moda",
         description: "+250mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 45,99",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-O.webp",
         link: "https://meli.la/2LzKCjv",
         featured: false
     },
@@ -269,8 +269,108 @@ const products = [
         category: "moda",
         description: "Nota 4.7 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 73,90",
-        image: "",
+        image: "https://http2.mlstatic.com/D_NQ_NP_626716-MLB124727805513_122026-O.webp",
         link: "https://meli.la/2eoL9np",
+        featured: false
+    },
+    {
+        id: "beleza-16",
+        name: "Kit Maleta De Maquiagem Completa Profissional Luxo Presente",
+        category: "beleza",
+        description: "Nota 4.9 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 154,77",
+        image: "https://http2.mlstatic.com/D_NQ_NP_627088-MLB121137890084_122026-O.webp",
+        link: "https://meli.la/296t13x",
+        featured: false
+    },
+    {
+        id: "beleza-17",
+        name: "Kit Unhas De Gel Cabine Lixadeira Alongamento Extensão",
+        category: "beleza",
+        description: "Nota 4.7 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 164,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_703517-MLB116778241110_092026-O.webp",
+        link: "https://meli.la/2wwfTwK",
+        featured: false
+    },
+    {
+        id: "beleza-18",
+        name: "Kit Primer Sem Ácido + Desidrat Desidratador De Unhas Vòlia",
+        category: "beleza",
+        description: "Nota 4.8 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 37,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_762820-MLB99388244367_112025-O.webp",
+        link: "https://meli.la/23kNzhn",
+        featured: false
+    },
+    {
+        id: "beleza-19",
+        name: "Caneta Depilador Sobrancelha Elétrico Super Premium Cor Branco Cartel Barber Shop",
+        category: "beleza",
+        description: "Nota 4.7 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 19,00",
+        image: "https://http2.mlstatic.com/D_NQ_NP_971232-MLA114502386200_082026-O.webp",
+        link: "https://meli.la/2UgQGjz",
+        featured: false
+    },
+    {
+        id: "beleza-20",
+        name: "Depilador Philips Satinelli Bre229/00 Bivolt - Rosa",
+        category: "beleza",
+        description: "Nota 4.8 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 209,00",
+        image: "https://http2.mlstatic.com/D_NQ_NP_776474-MLA85503831924_062025-O.webp",
+        link: "https://meli.la/2tJmCYx",
+        featured: false
+    },
+    {
+        id: "games-21",
+        name: "Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth Celular Headset Sem Fio Com P2 Marca Redfin",
+        category: "games",
+        description: "Nota 4.7 e +250mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 59,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-O.webp",
+        link: "https://meli.la/2EvCv9H",
+        featured: false
+    },
+    {
+        id: "games-22",
+        name: "Fone De Ouvido Headset Gamer Havit H2002d P3 Para PS3/PS4/PS5/XBOX/PC Cor Preto",
+        category: "games",
+        description: "Nota 4.9 e +100mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 189,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_759854-MLA99487952684_112025-O.webp",
+        link: "https://meli.la/2Zcx8EL",
+        featured: false
+    },
+    {
+        id: "games-23",
+        name: "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível",
+        category: "games",
+        description: "Nota 4.9 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 174,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-O.webp",
+        link: "https://meli.la/18QV1M2",
+        featured: false
+    },
+    {
+        id: "games-24",
+        name: "Kit Teclado E Mouse Gamer Led Rgb Para Notebook Computador Preto",
+        category: "games",
+        description: "Nota 4.7 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 49,99",
+        image: "https://http2.mlstatic.com/D_NQ_NP_934333-MLA114684248612_082026-O.webp",
+        link: "https://meli.la/2mJBFBK",
+        featured: false
+    },
+    {
+        id: "games-25",
+        name: "Kit Teclado Gamer Thype Membrana Com Mouse Rgb Luminoso Cor Do Mouse Preto Cor Do Teclado Preto",
+        category: "games",
+        description: "Nota 4.8 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 59,24",
+        image: "https://http2.mlstatic.com/D_NQ_NP_769634-MLA112411572617_052026-O.webp",
+        link: "https://meli.la/2LjyXvY",
         featured: false
     }
 
