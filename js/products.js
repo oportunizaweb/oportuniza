@@ -622,9 +622,7 @@ const products = [
         image: "https://http2.mlstatic.com/D_NQ_NP_663291-MLU78549262250_082024-O.webp",
         link: "https://meli.la/1VXBMc8",
         featured: false
-    }
-
-
+    },
     {
         id: "echo-dot-alexa-amazon",
         name: "Echo Dot Smart speaker com Alexa",
