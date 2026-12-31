@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
             logo.classList.add("zbd-logo");
         }
 
-        if (platform.id === "prime-opinion") {
+        if (["prime-opinion","faucetpay"].includes(platform.id)) {
             logo.classList.add("prime-logo");
         }
 
@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const img = document.createElement("img");
             img.src = platform.image;
             img.alt = platform.name;
-            img.className = "platform-logo-img" + (platform.id === "prime-opinion" ? " logo-contain" : "");
+            img.className = "platform-logo-img" + (["prime-opinion","faucetpay"].includes(platform.id) ? " logo-contain" : "");
             logo.appendChild(img);
         } else {
             logo.textContent =
