@@ -372,6 +372,256 @@ const products = [
         image: "https://http2.mlstatic.com/D_NQ_NP_769634-MLA112411572617_052026-O.webp",
         link: "https://meli.la/2LjyXvY",
         featured: false
+    },
+    {
+        id: "tecnologia-26",
+        name: "Projetor Portátil HY300 Mini 4K Compatível Android 11 Wi-Fi 5G Bluetooth Smart Portátil Rotação 180° Tela Grande para Filmes Séries Jogos Aulas e Apresentações Home Theater Cinema - Hardline",
+        category: "tecnologia",
+        description: "Nota 4.7 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 186,99",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_751824-MLA107241064747_022026-F.jpg",
+        link: "https://meli.la/27rE3DX",
+        featured: false
+    },
+    {
+        id: "tecnologia-27",
+        name: "Microfone Lapela Redondo Sem Fio Duplo Imã iPhone E Android",
+        category: "tecnologia",
+        description: "Nota 4.6 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 52,19",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_891831-MLB113299318759_062026-F.jpg",
+        link: "https://meli.la/2edZNXd",
+        featured: false
+    },
+    {
+        id: "tecnologia-28",
+        name: "Mini Gravador De Voz Digital 8gb Até 96h Discreto Espião Usb",
+        category: "tecnologia",
+        description: "Nota 4.6 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 74,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_725105-MLB109238074631_042026-F.jpg",
+        link: "https://meli.la/1ePd9eL",
+        featured: false
+    },
+    {
+        id: "tecnologia-29",
+        name: "Smart Tv 32 Philco P32vik Roku Led Dolby Audio Hdr Wi-fi 110/220v",
+        category: "tecnologia",
+        description: "Nota 4.9 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 1.049,00",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_613277-MLA107276021677_022026-F.jpg",
+        link: "https://meli.la/2bbCinH",
+        featured: false
+    },
+    {
+        id: "tecnologia-30",
+        name: "Fire Stick Tv 4k Amazon Ultima Geração Alexa Original c/ VEGA-OS Preto",
+        category: "tecnologia",
+        description: "Nota 4.8 e +500 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 281,06",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_617791-MLA107272981657_022026-F.jpg",
+        link: "https://meli.la/28MD6Rg",
+        featured: false
+    },
+    {
+        id: "casa-31",
+        name: "Garrafa Térmica 2,5L Atacama Azul - Soprano",
+        category: "casa",
+        description: "Nota 4.7 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 39,28",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_901815-MLA109229074891_042026-F.jpg",
+        link: "https://meli.la/2dZbsMw",
+        featured: false
+    },
+    {
+        id: "casa-32",
+        name: "Camera Dupla Segurança Giratoria 360 Externa Wifi Full Hd",
+        category: "casa",
+        description: "Nota 4.8 e +500 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 114,99",
+        image: "https://http2.mlstatic.com/D_NQ_NP_740603-MLB120314503418_112026-O-camera-dupla-seguranca-giratoria-360-externa-wifi-full-hd.webp",
+        link: "https://meli.la/22TrVQp",
+        featured: false
+    },
+    {
+        id: "casa-33",
+        name: "Cafeteira Italiana Carneiri de Aço Inoxidável para 6 Xícaras e Fogão de Indução",
+        category: "casa",
+        description: "Nota 4.8 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 50,99",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_907169-MLA104759957987_012026-F.jpg",
+        link: "https://meli.la/1fMp92X",
+        featured: false
+    },
+    {
+        id: "casa-34",
+        name: "Boleira Com Tampa Transparente Mesa Posta Em Acrílico Resistente Ou Confeitaria BPA Free",
+        category: "casa",
+        description: "Nota 4.8 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 69,93",
+        image: "https://http2.mlstatic.com/D_NQ_NP_802614-MLA115917121484_092026-O.webp",
+        link: "https://meli.la/278pvyw",
+        featured: false
+    },
+    {
+        id: "casa-35",
+        name: "Bandeja Giratória 360° Bambu Organizadora Cozinha Temperos",
+        category: "casa",
+        description: "Nota 4.9 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 71,49",
+        image: "https://http2.mlstatic.com/D_NQ_NP_668844-MLB117879408469_092026-O-bandeja-giratoria-360-bambu-organizadora-cozinha-temperos.webp",
+        link: "https://meli.la/1izR3MQ",
+        featured: false
+    },
+    {
+        id: "moda-36",
+        name: "Kit Organizador de Mala com 7 Necessaires Impermeáveis para Viagem",
+        category: "moda",
+        description: "Nota 4.8 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 37,49",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_985891-MLB100001761789_122025-F.jpg",
+        link: "https://meli.la/1dJKAUS",
+        featured: false
+    },
+    {
+        id: "moda-37",
+        name: "Maiô Transpassado Barriga Chapada Compressão Leve Modeladora",
+        category: "moda",
+        description: "Nota 4.9 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 78,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_838002-MLB121601115708_122025-O-maio-transpassado-barriga-chapada-compressao-leve-modeladora.webp",
+        link: "https://meli.la/1ELs5VQ",
+        featured: false
+    },
+    {
+        id: "moda-38",
+        name: "Vestido Justo Longo Costas Nuas Fenda Lateral Colado Preto",
+        category: "moda",
+        description: "Nota 4.8 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 69,99",
+        image: "https://http2.mlstatic.com/D_NQ_NP_889324-MLB110586514064_052026-O-vestido-justo-longo-costas-nuas-fenda-lateral-colado-preto.webp",
+        link: "https://meli.la/1X9NL32",
+        featured: false
+    },
+    {
+        id: "moda-39",
+        name: "Kit 3 Bermuda Masculina Plus Size Tactel Elastano Academia",
+        category: "moda",
+        description: "Nota 4.8 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 97,86",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_614221-MLB100001775797_122025-F.jpg",
+        link: "https://meli.la/1yXxB6U",
+        featured: false
+    },
+    {
+        id: "moda-40",
+        name: "Kit 3 Em 1 Sandália + Babuche + Chinelo Infantil Menino Kids",
+        category: "moda",
+        description: "Nota 4.8 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 72,20",
+        image: "https://http2.mlstatic.com/D_NQ_NP_752057-MLB110071042587_042026-O-kit-3-em-1-sandalia-babuche-chinelo-infantil-menino-kids.webp",
+        link: "https://meli.la/1vpKXoq",
+        featured: false
+    },
+    {
+        id: "beleza-41",
+        name: "Kit Protetor Solar Nivea Sun FPS 50 Corporal 200ml + 100ml 2 Protetores Proteção Uva E Uvb",
+        category: "beleza",
+        description: "Nota 4.9 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 59,50",
+        image: "https://http2.mlstatic.com/D_NQ_NP_758744-MLA123267711985_122026-O.webp",
+        link: "https://meli.la/1xMyEeE",
+        featured: false
+    },
+    {
+        id: "beleza-42",
+        name: "Escova Secadora de Cabelos Soft Beauty Cherry Philco Pec13 1300w 4 em 1 seca, alisa, modela e dá volume",
+        category: "beleza",
+        description: "Nota 4.8 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 89,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_2X_995589-MLA99578977155_122025-F.jpg",
+        link: "https://meli.la/14eTC5t",
+        featured: false
+    },
+    {
+        id: "beleza-43",
+        name: "Natura Tododia Hidratante Acerola E Hibisco Refil 400ml",
+        category: "beleza",
+        description: "Nota 4.9 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 40,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_852732-MLA88457896813_072025-O.webp",
+        link: "https://meli.la/1cr1jbe",
+        featured: false
+    },
+    {
+        id: "beleza-44",
+        name: "Modelador de cachos de barril Taiff Curves 2.5cm de diâmetro",
+        category: "beleza",
+        description: "Nota 4.9 e +100mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 178,84",
+        image: "https://http2.mlstatic.com/D_NQ_NP_845083-MLA79629755600_102024-O.webp",
+        link: "https://meli.la/1xTbD9b",
+        featured: false
+    },
+    {
+        id: "beleza-45",
+        name: "Kit Gloss Hidratante Labial Franboesa + Gloss Labial Lip Bunny Triple Chocolate - Fran By Franciny Ehlke - Cuidados De Maria",
+        category: "beleza",
+        description: "Nota 4.8 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 38,00",
+        image: "https://http2.mlstatic.com/D_NQ_NP_842770-MLA116205993339_082026-O.webp",
+        link: "https://meli.la/1Zg3XYN",
+        featured: false
+    },
+    {
+        id: "games-46",
+        name: "Grip Suporte Carregador Adaptador Controle Manete FlatShop Compatível Para Joy-con Joy-pad Nintendo Switch V1 Oled",
+        category: "games",
+        description: "Nota 4.8 e +500 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 39,92",
+        image: "https://http2.mlstatic.com/D_NQ_NP_769997-MLA116108625653_082026-O.webp",
+        link: "https://meli.la/1QcfXHM",
+        featured: false
+    },
+    {
+        id: "games-47",
+        name: "Sony PlayStation Store Gift Card R$ 150 (Digital)",
+        category: "games",
+        description: "Nota 5.0 e +750mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 150,00",
+        image: "https://http2.mlstatic.com/D_NQ_NP_902418-MLA116666090065_082026-O.webp",
+        link: "https://meli.la/24b7HG5",
+        featured: false
+    },
+    {
+        id: "games-48",
+        name: "Cadeira Gamer Lancer Preta e Branca Healer",
+        category: "games",
+        description: "Nota 4.7 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 521,55",
+        image: "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-O.webp",
+        link: "https://meli.la/2Ba3Wcb",
+        featured: false
+    },
+    {
+        id: "games-49",
+        name: "Grand Theft Auto VI (XBOX Series X|S) (Digital)",
+        category: "games",
+        description: "Nota 5.0 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 449,90",
+        image: "https://http2.mlstatic.com/D_NQ_NP_648692-MLA122000047237_112026-O.webp",
+        link: "https://meli.la/1rY15Xs",
+        featured: false
+    },
+    {
+        id: "games-50",
+        name: "Controle sem fio Microsoft Xbox One Controller preto com cabo para Windows",
+        category: "games",
+        description: "Nota 4.8 e +10mil vendidos. Preço no Pix. O preço pode mudar — confira no Mercado Livre.",
+        price: "R$ 395,91",
+        image: "https://http2.mlstatic.com/D_NQ_NP_663291-MLU78549262250_082024-O.webp",
+        link: "https://meli.la/1VXBMc8",
+        featured: false
     }
 
 ];
