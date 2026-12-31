@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const img = document.createElement("img");
             img.src = platform.image;
             img.alt = platform.name;
-            img.className = "platform-logo-img" + (["prime-opinion","faucetpay","attapoll","freecash","timebucks","sproutgigs","freelancer","meliuz","meseems"].includes(platform.id) ? " logo-contain" : "");
+            img.className = "platform-logo-img" + (platform.id === "meseems" ? " logo-orange" : (["prime-opinion","faucetpay","attapoll","freecash","timebucks","sproutgigs","freelancer","meliuz"].includes(platform.id) ? " logo-contain" : ""));
             logo.appendChild(img);
         } else {
             logo.textContent =

@@ -396,3 +396,9 @@
 }
 
 .share-whatsapp:hover { background: #1eb856; }
+
+.detail-brand-img.brand-orange { background: #f2571b; }
+.detail-brand-img.brand-orange img {
+    object-fit: contain;
+    background: #f2571b;
+}

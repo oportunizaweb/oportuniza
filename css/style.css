@@ -887,3 +887,8 @@ select {
     object-fit: contain;
     background: #ffffff;
 }
+
+.platform-logo-img.logo-orange {
+    object-fit: contain;
+    background: #f2571b;
+}
