@@ -120,4 +120,72 @@
             });
         });
     });
+
+    // Etapa 4: indicadores reais do dashboard.
+    var currentDays = 7;
+
+    function loadDashboard() {
+        var note = document.getElementById("dashboard-note");
+        var since = new Date();
+        if (currentDays === 1) {
+            since.setHours(0, 0, 0, 0);
+        } else {
+            since.setDate(since.getDate() - (currentDays - 1));
+            since.setHours(0, 0, 0, 0);
+        }
+        supabase.from("events")
+            .select("type, platform, visitor_id")
+            .gte("created_at", since.toISOString())
+            .limit(10000)
+            .then(function (result) {
+                if (result.error) {
+                    note.textContent = "Não foi possível carregar os indicadores agora.";
+                    return;
+                }
+                var rows = result.data || [];
+                var pageviews = rows.filter(function (r) { return r.type === "pageview"; });
+                var clicks = rows.filter(function (r) { return r.type === "click"; });
+                var visitors = {};
+                pageviews.forEach(function (r) { if (r.visitor_id) visitors[r.visitor_id] = true; });
+                var byPlatform = {};
+                pageviews.forEach(function (r) {
+                    if (r.platform) byPlatform[r.platform] = (byPlatform[r.platform] || 0) + 1;
+                });
+                var top = null;
+                Object.keys(byPlatform).forEach(function (key) {
+                    if (!top || byPlatform[key] > byPlatform[top]) top = key;
+                });
+                var names = {};
+                (typeof platforms !== "undefined" ? platforms : []).forEach(function (p) { names[p.id] = p.name; });
+                document.getElementById("card-visitors").textContent = Object.keys(visitors).length;
+                document.getElementById("card-pageviews").textContent = pageviews.length;
+                document.getElementById("card-clicks").textContent = clicks.length;
+                document.getElementById("card-rate").textContent =
+                    pageviews.length ? Math.round((clicks.length / pageviews.length) * 100) + "%" : "0%";
+                document.getElementById("card-platforms").textContent = (typeof platforms !== "undefined" ? platforms : []).length;
+                document.getElementById("card-top").textContent = top ? (names[top] || top) : "—";
+                note.textContent = rows.length
+                    ? "Números reais do período selecionado."
+                    : "Ainda sem acessos registrados neste período. A contagem começou agora.";
+            });
+    }
+
+    document.querySelectorAll(".period-button").forEach(function (button) {
+        button.addEventListener("click", function () {
+            document.querySelectorAll(".period-button").forEach(function (item) {
+                item.classList.remove("active");
+            });
+            button.classList.add("active");
+            currentDays = parseInt(button.getAttribute("data-days"), 10);
+            loadDashboard();
+        });
+    });
+
+    var dashboardLoaded = false;
+    supabase.auth.onAuthStateChange(function (event, session) {
+        if (session && !dashboardLoaded) {
+            dashboardLoaded = true;
+            loadDashboard();
+        }
+    });
 })();

@@ -178,3 +178,34 @@ body {
     .sidebar-nav { flex-direction: row; flex-wrap: wrap; }
     .panel-main { padding: 20px 16px; }
 }
+
+.period-filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+
+.period-button {
+    border: 1px solid var(--borda);
+    background: var(--branco);
+    color: var(--texto);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.period-button.active { background: var(--azul); border-color: var(--azul); color: var(--branco); font-weight: 700; }
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.indicator-card {
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 18px;
+    background: var(--fundo);
+}
+
+.indicator-card span { display: block; color: var(--texto-secundario); font-size: 14px; margin-bottom: 8px; }
+.indicator-card strong { font-size: 28px; }

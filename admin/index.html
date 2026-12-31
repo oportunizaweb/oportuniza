@@ -73,7 +73,21 @@
                 <span id="admin-email" class="admin-email"></span>
             </header>
             <section id="section-dashboard" class="panel-section">
-                <p class="empty-note">Estrutura do painel pronta. Os indicadores reais entram na Etapa 4.</p>
+                <div class="period-filter" role="group" aria-label="Período">
+                    <button type="button" class="period-button" data-days="1">Hoje</button>
+                    <button type="button" class="period-button active" data-days="7">Últimos 7 dias</button>
+                    <button type="button" class="period-button" data-days="30">Últimos 30 dias</button>
+                    <button type="button" class="period-button" data-days="90">Últimos 90 dias</button>
+                </div>
+                <div class="cards-grid">
+                    <div class="indicator-card"><span>Visitantes únicos</span><strong id="card-visitors">–</strong></div>
+                    <div class="indicator-card"><span>Visualizações</span><strong id="card-pageviews">–</strong></div>
+                    <div class="indicator-card"><span>Cliques nos links</span><strong id="card-clicks">–</strong></div>
+                    <div class="indicator-card"><span>Taxa de cliques</span><strong id="card-rate">–</strong></div>
+                    <div class="indicator-card"><span>Plataformas cadastradas</span><strong id="card-platforms">–</strong></div>
+                    <div class="indicator-card"><span>Plataforma mais acessada</span><strong id="card-top">–</strong></div>
+                </div>
+                <p id="dashboard-note" class="empty-note">Carregando indicadores…</p>
             </section>
             <section id="section-visitantes" class="panel-section" hidden>
                 <p class="empty-note">Visitantes entram na Etapa 5, com o registro no site.</p>
@@ -102,6 +116,7 @@
     <p id="loading-view" class="loading">Carregando…</p>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/platforms.js"></script>
     <script src="../js/supabase-config.js"></script>
     <script src="../js/admin.js"></script>
 </body>
