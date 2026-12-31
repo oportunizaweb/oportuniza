@@ -123,8 +123,8 @@
                     <p class="detail-description">
                         Tem uma sugestão de plataforma, uma crítica
                         ou um elogio? Escolha o tipo, escreva sua
-                        mensagem e clique em enviar: o Gmail abre
-                        com tudo preenchido, é só confirmar o envio.
+                        mensagem e clique em enviar. Ela chega
+                        direto no nosso e-mail.
                     </p>
                 </div>
                 <div class="detail-brand" style="color: #2463eb;">O</div>
@@ -134,9 +134,14 @@
         <section class="detail-section">
             <div class="detail-container detail-content">
                 <div class="contact-thanks" id="obrigado">
-                    ✅ O Gmail foi aberto com a mensagem pronta. É só clicar em enviar lá. Obrigado pelo contato!
+                    ✅ Mensagem enviada! Obrigado pelo contato.
                 </div>
-                <form class="contact-form" id="form-contato" action="#" method="POST">
+                <form class="contact-form" id="form-contato" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="572a2a47-394f-4d50-b76c-11ac1ba72f96">
+                    <input type="hidden" name="subject" id="assunto" value="Sugestão pelo site Oportuniza">
+                    <input type="hidden" name="from_name" value="Site Oportuniza">
+                    <input type="hidden" name="redirect" value="https://oportunizaweb.github.io/oportuniza/contato/?enviado=1">
+                    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 
                     <label>O que você quer enviar?</label>
                     <div class="contact-types">
@@ -146,13 +151,13 @@
                     </div>
 
                     <label for="nome">Seu nome</label>
-                    <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required>
+                    <input type="text" id="nome" name="name" placeholder="Como podemos te chamar?" required>
 
                     <label for="email">Seu e-mail (para respondermos)</label>
                     <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
 
                     <label for="mensagem">Sua mensagem</label>
-                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva aqui sua sugestão, crítica ou elogio..." required></textarea>
+                    <textarea id="mensagem" name="message" rows="6" placeholder="Escreva aqui sua sugestão, crítica ou elogio..." required></textarea>
 
                     <button type="submit" class="contact-submit">Enviar mensagem</button>
                     <p class="contact-note">
@@ -164,19 +169,17 @@
         </section>
     </main>
     <script>
-        // monta o e-mail com tipo, nome e mensagem ao enviar
-        document.getElementById("form-contato").addEventListener("submit", function (evento) {
-            evento.preventDefault();
-            var tipo = document.querySelector('input[name="tipo"]:checked').value;
-            var nome = document.getElementById("nome").value.trim();
-            var email = document.getElementById("email").value.trim();
-            var mensagem = document.getElementById("mensagem").value.trim();
-            var assunto = tipo + " pelo site Oportuniza";
-            var corpo = "Tipo: " + tipo + "\nNome: " + nome + "\nE-mail: " + email + "\n\n" + mensagem;
-            document.getElementById("obrigado").style.display = "block";
-            window.open("https://mail.google.com/mail/?view=cm&fs=1&to=nandovr@gmail.com&su=" +
-                encodeURIComponent(assunto) + "&body=" + encodeURIComponent(corpo), "_blank");
+        // assunto do e-mail conforme o tipo escolhido
+        var assunto = document.getElementById("assunto");
+        document.querySelectorAll('input[name="tipo"]').forEach(function (radio) {
+            radio.addEventListener("change", function () {
+                assunto.value = radio.value + " pelo site Oportuniza";
+            });
         });
+        // agradecimento após enviar
+        if (new URLSearchParams(location.search).get("enviado") === "1") {
+            document.getElementById("obrigado").style.display = "block";
+        }
     </script>
     <script src="../js/supabase-config.js"></script>
     <script src="../js/stats.js"></script>
