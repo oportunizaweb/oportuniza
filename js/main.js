@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", function () {
         pesquisas: "Pesquisas online",
         carteiras: "Carteiras digitais",
         trabalho: "Trabalho online",
+        cashback: "Cashback",
         indicacoes: "Indicações",
         cripto: "Criptomoedas"
     };
