@@ -379,3 +379,5 @@
     object-fit: contain;
     background: #ffffff;
 }
+
+.detail-brand-img.brand-contain { background: #1e2a3a; }
