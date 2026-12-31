@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /oportuniza/admin/
+
+Sitemap: https://oportunizaweb.github.io/oportuniza/sitemap.xml
