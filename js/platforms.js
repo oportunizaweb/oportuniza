@@ -92,7 +92,7 @@ const platforms = [
     {
         id: "timebucks",
         name: "TimeBucks",
-        category: "trabalho-online",
+        category: "trabalho",
         description:
             "Plataforma de microtarefas, pesquisas e vídeos com recompensas em dinheiro.",
         tags: ["Microtarefas", "Pesquisas", "Trabalho online"],
