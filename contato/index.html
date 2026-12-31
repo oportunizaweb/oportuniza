@@ -123,9 +123,8 @@
                     <p class="detail-description">
                         Tem uma sugestão de plataforma, uma crítica
                         ou um elogio? Escolha o tipo, escreva sua
-                        mensagem e clique em enviar: seu aplicativo
-                        de e-mail abre com tudo preenchido, é só
-                        confirmar o envio.
+                        mensagem e clique em enviar: o Gmail abre
+                        com tudo preenchido, é só confirmar o envio.
                     </p>
                 </div>
                 <div class="detail-brand" style="color: #2463eb;">O</div>
@@ -135,9 +134,9 @@
         <section class="detail-section">
             <div class="detail-container detail-content">
                 <div class="contact-thanks" id="obrigado">
-                    ✅ Seu e-mail foi aberto com a mensagem pronta. É só clicar em enviar lá. Obrigado pelo contato!
+                    ✅ O Gmail foi aberto com a mensagem pronta. É só clicar em enviar lá. Obrigado pelo contato!
                 </div>
-                <form class="contact-form" id="form-contato" action="mailto:nandovr@gmail.com" method="POST">
+                <form class="contact-form" id="form-contato" action="#" method="POST">
 
                     <label>O que você quer enviar?</label>
                     <div class="contact-types">
@@ -175,8 +174,8 @@
             var assunto = tipo + " pelo site Oportuniza";
             var corpo = "Tipo: " + tipo + "\nNome: " + nome + "\nE-mail: " + email + "\n\n" + mensagem;
             document.getElementById("obrigado").style.display = "block";
-            location.href = "mailto:nandovr@gmail.com?subject=" + encodeURIComponent(assunto) +
-                "&body=" + encodeURIComponent(corpo);
+            window.open("https://mail.google.com/mail/?view=cm&fs=1&to=nandovr@gmail.com&su=" +
+                encodeURIComponent(assunto) + "&body=" + encodeURIComponent(corpo), "_blank");
         });
     </script>
     <script src="../js/supabase-config.js"></script>
