@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato: Sugestão, crítica ou elogio | Oportuniza</title>
+    <meta name="description" content="Fale com o Oportuniza: envie uma sugestão, uma crítica ou um elogio pelo formulário de contato.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="../css/style.css?v=2">
+    <link rel="stylesheet" href="../css/detail.css?v=2">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contato: Sugestão, crítica ou elogio | Oportuniza">
+    <meta property="og:description" content="Fale com o Oportuniza: envie uma sugestão, uma crítica ou um elogio pelo formulário de contato.">
+    <meta property="og:url" content="https://oportunizaweb.github.io/oportuniza/contato/">
+    <meta property="og:image" content="https://oportunizaweb.github.io/oportuniza/capa.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <style>
+        .contact-form {
+            background: #ffffff;
+            border: 1px solid #e7ebf2;
+            border-radius: 18px;
+            padding: 32px;
+            box-shadow: 0 10px 30px rgba(23, 32, 51, 0.06);
+        }
+        .contact-form label {
+            display: block;
+            font-weight: 700;
+            color: #172033;
+            margin: 22px 0 8px;
+        }
+        .contact-form label:first-child {
+            margin-top: 0;
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #d7deea;
+            border-radius: 10px;
+            font: inherit;
+            color: #172033;
+            background: #fbfcff;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: 2px solid #2463eb;
+            outline-offset: 1px;
+            background: #ffffff;
+        }
+        .contact-types {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .contact-types label {
+            margin: 0;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 18px;
+            border: 1px solid #d7deea;
+            border-radius: 999px;
+            background: #f5f8ff;
+            cursor: pointer;
+        }
+        .contact-types input {
+            accent-color: #2463eb;
+            width: 17px;
+            height: 17px;
+        }
+        .contact-submit {
+            margin-top: 28px;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            background: #2463eb;
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+        .contact-submit:hover {
+            background: #1749bd;
+        }
+        .contact-note {
+            margin-top: 16px;
+            font-size: 14px;
+            color: #647084;
+            text-align: center;
+        }
+        .contact-thanks {
+            display: none;
+            background: #e9f9f3;
+            border: 1px solid #13a879;
+            color: #0b6e4f;
+            border-radius: 14px;
+            padding: 22px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body class="detail-page">
+    <header class="detail-header">
+        <div class="detail-header-content">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">O</span>
+                <span>oportuniza</span>
+            </a>
+            <a href="../index.html" class="detail-back">← Voltar ao portal</a>
+        </div>
+    </header>
+    <main>
+        <section class="detail-hero">
+            <div class="detail-container detail-hero-content">
+                <div>
+                    <span class="detail-category">CONTATO</span>
+                    <h1>Fale com o Oportuniza</h1>
+                    <p class="detail-description">
+                        Tem uma sugestão de plataforma, uma crítica
+                        ou um elogio? Escolha o tipo, escreva sua
+                        mensagem e envie. Ela chega direto no nosso
+                        e-mail.
+                    </p>
+                </div>
+                <div class="detail-brand" style="color: #2463eb;">O</div>
+            </div>
+        </section>
+
+        <section class="detail-section">
+            <div class="detail-container detail-content">
+                <div class="contact-thanks" id="obrigado">
+                    ✅ Mensagem enviada! Obrigado pelo contato.
+                </div>
+                <form class="contact-form" action="https://formsubmit.co/nandovr@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" id="assunto" value="Contato pelo site Oportuniza">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="https://oportunizaweb.github.io/oportuniza/contato/?enviado=1">
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <label>O que você quer enviar?</label>
+                    <div class="contact-types">
+                        <label><input type="radio" name="tipo" value="Sugestão" checked> 💡 Sugestão</label>
+                        <label><input type="radio" name="tipo" value="Crítica"> 📝 Crítica</label>
+                        <label><input type="radio" name="tipo" value="Elogio"> ⭐ Elogio</label>
+                    </div>
+
+                    <label for="nome">Seu nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" required>
+
+                    <label for="email">Seu e-mail (para respondermos)</label>
+                    <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+
+                    <label for="mensagem">Sua mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva aqui sua sugestão, crítica ou elogio..." required></textarea>
+
+                    <button type="submit" class="contact-submit">Enviar mensagem</button>
+                    <p class="contact-note">
+                        Seus dados são usados só para responder seu contato.
+                        Veja nossa <a href="../privacidade/index.html" style="color:#2463eb; font-weight:700;">Política de Privacidade</a>.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script>
+        // assunto do e-mail conforme o tipo escolhido
+        var assunto = document.getElementById("assunto");
+        document.querySelectorAll('input[name="tipo"]').forEach(function (radio) {
+            radio.addEventListener("change", function () {
+                assunto.value = radio.value + " pelo site Oportuniza";
+            });
+        });
+        assunto.value = "Sugestão pelo site Oportuniza";
+        // agradecimento após enviar
+        if (new URLSearchParams(location.search).get("enviado") === "1") {
+            document.getElementById("obrigado").style.display = "block";
+        }
+    </script>
+    <script src="../js/supabase-config.js"></script>
+    <script src="../js/stats.js"></script>
+</body>
+</html>
