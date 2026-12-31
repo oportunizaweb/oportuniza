@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo | Oportuniza</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <section id="login-view" class="login-view" hidden>
+        <div class="login-card">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">O</span>
+                <span>oportuniza</span>
+            </a>
+            <h1>Painel administrativo</h1>
+            <p class="login-subtitle">Acesso exclusivo do administrador.</p>
+            <form id="login-form">
+                <label for="login-email">E-mail</label>
+                <input type="email" id="login-email" autocomplete="email" required>
+                <label for="login-password">Senha</label>
+                <input type="password" id="login-password" autocomplete="current-password" required>
+                <button type="submit" class="button-primary">Entrar</button>
+                <p id="login-error" class="form-error" hidden></p>
+            </form>
+            <button type="button" id="forgot-password" class="link-button">Esqueci minha senha</button>
+            <p id="login-message" class="form-message" hidden></p>
+        </div>
+    </section>
+
+    <section id="set-password-view" class="login-view" hidden>
+        <div class="login-card">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">O</span>
+                <span>oportuniza</span>
+            </a>
+            <h1>Defina sua senha</h1>
+            <p class="login-subtitle">Crie a senha do administrador para entrar no painel.</p>
+            <form id="set-password-form">
+                <label for="new-password">Nova senha</label>
+                <input type="password" id="new-password" autocomplete="new-password" minlength="8" required>
+                <label for="confirm-password">Confirme a senha</label>
+                <input type="password" id="confirm-password" autocomplete="new-password" minlength="8" required>
+                <button type="submit" class="button-primary">Salvar senha e entrar</button>
+                <p id="set-password-error" class="form-error" hidden></p>
+            </form>
+        </div>
+    </section>
+
+    <div id="panel-view" class="panel" hidden>
+        <aside class="sidebar">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">O</span>
+                <span>oportuniza</span>
+            </a>
+            <nav class="sidebar-nav">
+                <button type="button" class="nav-item active" data-section="dashboard">Dashboard</button>
+                <button type="button" class="nav-item" data-section="visitantes">Visitantes</button>
+                <button type="button" class="nav-item" data-section="visualizacoes">Visualizações</button>
+                <button type="button" class="nav-item" data-section="cliques">Cliques</button>
+                <button type="button" class="nav-item" data-section="plataformas">Plataformas</button>
+                <button type="button" class="nav-item" data-section="ranking">Ranking</button>
+                <button type="button" class="nav-item" data-section="origem">Origem dos acessos</button>
+                <button type="button" class="nav-item" data-section="configuracoes">Configurações</button>
+            </nav>
+            <button type="button" id="logout-button" class="nav-item nav-logout">Sair</button>
+        </aside>
+        <main class="panel-main">
+            <header class="panel-header">
+                <h1 id="section-title">Dashboard</h1>
+                <span id="admin-email" class="admin-email"></span>
+            </header>
+            <section id="section-dashboard" class="panel-section">
+                <p class="empty-note">Estrutura do painel pronta. Os indicadores reais entram na Etapa 4.</p>
+            </section>
+            <section id="section-visitantes" class="panel-section" hidden>
+                <p class="empty-note">Visitantes entram na Etapa 5, com o registro no site.</p>
+            </section>
+            <section id="section-visualizacoes" class="panel-section" hidden>
+                <p class="empty-note">Visualizações entram na Etapa 5, com o registro no site.</p>
+            </section>
+            <section id="section-cliques" class="panel-section" hidden>
+                <p class="empty-note">Cliques entram na Etapa 6, com o registro nos links de indicação.</p>
+            </section>
+            <section id="section-plataformas" class="panel-section" hidden>
+                <p class="empty-note">Plataformas cadastradas serão listadas aqui a partir do platforms.js.</p>
+            </section>
+            <section id="section-ranking" class="panel-section" hidden>
+                <p class="empty-note">Ranking e gráficos entram na Etapa 7.</p>
+            </section>
+            <section id="section-origem" class="panel-section" hidden>
+                <p class="empty-note">Origem dos acessos e dispositivos entram na Etapa 8.</p>
+            </section>
+            <section id="section-configuracoes" class="panel-section" hidden>
+                <p class="empty-note">Configurações do painel.</p>
+            </section>
+        </main>
+    </div>
+
+    <p id="loading-view" class="loading">Carregando…</p>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../js/supabase-config.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+</html>
