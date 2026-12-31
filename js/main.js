@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", function () {
             logo.classList.add("zbd-logo");
         }
 
-        if (["prime-opinion","faucetpay","attapoll","freecash","timebucks","sproutgigs","freelancer","meliuz","meseems"].includes(platform.id)) {
+        if (["prime-opinion","faucetpay","attapoll","freecash","timebucks","sproutgigs","freelancer","meliuz","clickworker","meseems"].includes(platform.id)) {
             logo.classList.add("prime-logo");
         }
 
