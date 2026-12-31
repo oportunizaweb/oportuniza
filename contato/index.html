@@ -123,8 +123,9 @@
                     <p class="detail-description">
                         Tem uma sugestão de plataforma, uma crítica
                         ou um elogio? Escolha o tipo, escreva sua
-                        mensagem e envie. Ela chega direto no nosso
-                        e-mail.
+                        mensagem e clique em enviar: seu aplicativo
+                        de e-mail abre com tudo preenchido, é só
+                        confirmar o envio.
                     </p>
                 </div>
                 <div class="detail-brand" style="color: #2463eb;">O</div>
@@ -134,13 +135,9 @@
         <section class="detail-section">
             <div class="detail-container detail-content">
                 <div class="contact-thanks" id="obrigado">
-                    ✅ Mensagem enviada! Obrigado pelo contato.
+                    ✅ Seu e-mail foi aberto com a mensagem pronta. É só clicar em enviar lá. Obrigado pelo contato!
                 </div>
-                <form class="contact-form" action="https://formsubmit.co/nandovr@gmail.com" method="POST">
-                    <input type="hidden" name="_subject" id="assunto" value="Contato pelo site Oportuniza">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_next" value="https://oportunizaweb.github.io/oportuniza/contato/?enviado=1">
-                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                <form class="contact-form" id="form-contato" action="mailto:nandovr@gmail.com" method="POST">
 
                     <label>O que você quer enviar?</label>
                     <div class="contact-types">
@@ -168,18 +165,19 @@
         </section>
     </main>
     <script>
-        // assunto do e-mail conforme o tipo escolhido
-        var assunto = document.getElementById("assunto");
-        document.querySelectorAll('input[name="tipo"]').forEach(function (radio) {
-            radio.addEventListener("change", function () {
-                assunto.value = radio.value + " pelo site Oportuniza";
-            });
-        });
-        assunto.value = "Sugestão pelo site Oportuniza";
-        // agradecimento após enviar
-        if (new URLSearchParams(location.search).get("enviado") === "1") {
+        // monta o e-mail com tipo, nome e mensagem ao enviar
+        document.getElementById("form-contato").addEventListener("submit", function (evento) {
+            evento.preventDefault();
+            var tipo = document.querySelector('input[name="tipo"]:checked').value;
+            var nome = document.getElementById("nome").value.trim();
+            var email = document.getElementById("email").value.trim();
+            var mensagem = document.getElementById("mensagem").value.trim();
+            var assunto = tipo + " pelo site Oportuniza";
+            var corpo = "Tipo: " + tipo + "\nNome: " + nome + "\nE-mail: " + email + "\n\n" + mensagem;
             document.getElementById("obrigado").style.display = "block";
-        }
+            location.href = "mailto:nandovr@gmail.com?subject=" + encodeURIComponent(assunto) +
+                "&body=" + encodeURIComponent(corpo);
+        });
     </script>
     <script src="../js/supabase-config.js"></script>
     <script src="../js/stats.js"></script>
