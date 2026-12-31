@@ -14,6 +14,9 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
+    let selectedStore = "mercado-livre";
+    const storeButtons = document.querySelectorAll(".store-button");
+
     const categoryNames = {
         "mais-vendidos": "Mais vendidos",
         tecnologia: "Tecnologia",
@@ -108,7 +111,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 selectedCategory === "todas" ||
                 product.category === selectedCategory;
 
-            if (matchesSearch && matchesCategory) {
+            const matchesStore =
+                (product.store || "mercado-livre") === selectedStore;
+
+            if (matchesSearch && matchesCategory && matchesStore) {
 
                 productsGrid.appendChild(createProductCard(product));
 
@@ -121,6 +127,16 @@ document.addEventListener("DOMContentLoaded", function () {
             productsEmpty.hidden = visibleCount !== 0;
         }
     }
+
+    storeButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+            selectedStore = button.dataset.store;
+            storeButtons.forEach(function (b) {
+                b.classList.toggle("active", b === button);
+            });
+            filterProducts();
+        });
+    });
 
     searchInput.addEventListener("input", filterProducts);
     categoryFilter.addEventListener("change", filterProducts);
