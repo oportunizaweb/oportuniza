@@ -381,3 +381,18 @@
 }
 
 .detail-brand-img.brand-contain { background: #1e2a3a; }
+
+.share-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: #25d366;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.share-whatsapp:hover { background: #1eb856; }
