@@ -324,4 +324,107 @@
             if (section === "origem") loadOrigin();
         });
     });
+
+    // Telas complementares: visitantes, visualizacoes, cliques, plataformas.
+    function loadVisitors() {
+        fetchEvents(function (rows) {
+            var views = rows.filter(function (r) { return r.type === "pageview"; });
+            var visitors = {};
+            views.forEach(function (r) { if (r.visitor_id) visitors[r.visitor_id] = true; });
+            var total = Object.keys(visitors).length;
+            document.getElementById("visitors-total").textContent = total;
+            document.getElementById("visitors-average").textContent =
+                total ? (views.length / total).toFixed(1).replace(".", ",") : "0";
+            var days = [], byDay = {};
+            for (var d = currentDays - 1; d >= 0; d--) {
+                var date = new Date(); date.setDate(date.getDate() - d);
+                var key = date.toISOString().slice(0, 10);
+                days.push(key.slice(8, 10) + "/" + key.slice(5, 7));
+                byDay[key] = {};
+            }
+            views.forEach(function (r) {
+                var key = (r.created_at || "").slice(0, 10);
+                if (byDay[key] && r.visitor_id) byDay[key][r.visitor_id] = true;
+            });
+            drawChart("chart-visitors-page", "line", days,
+                Object.keys(byDay).map(function (k) { return Object.keys(byDay[k]).length; }), "#2463eb");
+            document.getElementById("visitors-note").textContent = views.length
+                ? "Visitantes do período selecionado no Dashboard."
+                : "Ainda sem acessos registrados neste período.";
+        });
+    }
+
+    function loadViews() {
+        fetchEvents(function (rows) {
+            var counts = {};
+            rows.filter(function (r) { return r.type === "pageview"; }).forEach(function (r) {
+                counts[r.page] = (counts[r.page] || 0) + 1;
+            });
+            fillList("pages-list", counts);
+            document.getElementById("views-note").textContent = Object.keys(counts).length
+                ? "Páginas do período selecionado no Dashboard."
+                : "Ainda sem acessos registrados neste período.";
+        });
+    }
+
+    function loadClicks() {
+        var since = new Date();
+        if (currentDays === 1) { since.setHours(0, 0, 0, 0); }
+        else { since.setDate(since.getDate() - (currentDays - 1)); since.setHours(0, 0, 0, 0); }
+        supabase.from("events")
+            .select("platform, page, source, device, created_at")
+            .eq("type", "click")
+            .gte("created_at", since.toISOString())
+            .order("created_at", { ascending: false })
+            .limit(100)
+            .then(function (result) {
+                var rows = result.error ? [] : (result.data || []);
+                var info = platformInfo();
+                document.getElementById("clicks-body").innerHTML = rows.map(function (r) {
+                    var when = new Date(r.created_at).toLocaleString("pt-BR");
+                    var name = r.platform && info[r.platform] ? info[r.platform].name : (r.platform || "—");
+                    return "<tr><td>" + when + "</td><td>" + name + "</td><td>" + r.page +
+                        "</td><td>" + (r.source || "—") + "</td><td>" + (r.device || "—") + "</td></tr>";
+                }).join("");
+                document.getElementById("clicks-note").textContent = rows.length
+                    ? "Últimos cliques do período selecionado no Dashboard."
+                    : "Ainda sem cliques registrados neste período.";
+            });
+    }
+
+    function loadPlatforms() {
+        fetchEvents(function (rows) {
+            var stats = {};
+            rows.forEach(function (r) {
+                if (!r.platform) return;
+                if (!stats[r.platform]) stats[r.platform] = { views: 0, clicks: 0 };
+                if (r.type === "pageview") stats[r.platform].views++;
+                if (r.type === "click") stats[r.platform].clicks++;
+            });
+            var list = (typeof platforms !== "undefined" ? platforms : []);
+            document.getElementById("platforms-body").innerHTML = list.map(function (p) {
+                var st = stats[p.id] || { views: 0, clicks: 0 };
+                return "<tr><td>" + p.name + "</td><td>" + p.category + "</td><td>" + p.page +
+                    "</td><td>" + (p.featured ? "Destaque" : "Ativa") + "</td><td>" + st.views +
+                    "</td><td>" + st.clicks + "</td></tr>";
+            }).join("");
+        });
+    }
+
+    document.querySelectorAll(".nav-item[data-section]").forEach(function (button) {
+        button.addEventListener("click", function () {
+            var section = button.getAttribute("data-section");
+            if (section === "visitantes") loadVisitors();
+            if (section === "visualizacoes") loadViews();
+            if (section === "cliques") loadClicks();
+            if (section === "plataformas") loadPlatforms();
+            if (section === "configuracoes") {
+                supabase.auth.getSession().then(function (result) {
+                    var session = result.data.session;
+                    document.getElementById("settings-email").textContent =
+                        session ? session.user.email : "—";
+                });
+            }
+        });
+    });
 })();

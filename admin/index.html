@@ -90,16 +90,34 @@
                 <p id="dashboard-note" class="empty-note">Carregando indicadores…</p>
             </section>
             <section id="section-visitantes" class="panel-section" hidden>
-                <p class="empty-note">Visitantes entram na Etapa 5, com o registro no site.</p>
+                <div class="cards-grid">
+                    <div class="indicator-card"><span>Visitantes únicos no período</span><strong id="visitors-total">–</strong></div>
+                    <div class="indicator-card"><span>Visualizações por visitante</span><strong id="visitors-average">–</strong></div>
+                </div>
+                <div class="chart-card"><h2>Visitantes por dia</h2><canvas id="chart-visitors-page"></canvas></div>
+                <p id="visitors-note" class="empty-note"></p>
             </section>
             <section id="section-visualizacoes" class="panel-section" hidden>
-                <p class="empty-note">Visualizações entram na Etapa 5, com o registro no site.</p>
+                <div class="chart-card"><h2>Páginas mais visualizadas</h2><div id="pages-list"></div></div>
+                <p id="views-note" class="empty-note"></p>
             </section>
             <section id="section-cliques" class="panel-section" hidden>
-                <p class="empty-note">Cliques entram na Etapa 6, com o registro nos links de indicação.</p>
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead><tr><th>Data e hora</th><th>Plataforma</th><th>Página de origem</th><th>Origem</th><th>Dispositivo</th></tr></thead>
+                        <tbody id="clicks-body"></tbody>
+                    </table>
+                </div>
+                <p id="clicks-note" class="empty-note"></p>
             </section>
             <section id="section-plataformas" class="panel-section" hidden>
-                <p class="empty-note">Plataformas cadastradas serão listadas aqui a partir do platforms.js.</p>
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead><tr><th>Plataforma</th><th>Categoria</th><th>Página</th><th>Situação</th><th>Visualizações</th><th>Cliques</th></tr></thead>
+                        <tbody id="platforms-body"></tbody>
+                    </table>
+                </div>
+                <p class="empty-note">Cadastro lido do platforms.js. Destaque é o cartão que aparece na página inicial (máximo 4).</p>
             </section>
             <section id="section-ranking" class="panel-section" hidden>
                 <div class="period-filter" role="group" aria-label="Ordenar ranking">
@@ -131,7 +149,17 @@
                 <p id="origin-note" class="empty-note"></p>
             </section>
             <section id="section-configuracoes" class="panel-section" hidden>
-                <p class="empty-note">Configurações do painel.</p>
+                <div class="chart-card">
+                    <h2>Administrador</h2>
+                    <div class="stat-row"><span>E-mail</span><strong id="settings-email">–</strong></div>
+                    <div class="stat-row"><span>Site</span><strong>oportunizaweb.github.io/oportuniza</strong></div>
+                    <div class="stat-row"><span>Banco de dados</span><strong>Supabase (projeto oportuniza)</strong></div>
+                    <div class="stat-row"><span>Cadastro público</span><strong>Desligado</strong></div>
+                </div>
+                <div class="chart-card" style="margin-top:16px;">
+                    <h2>O que é coletado dos visitantes</h2>
+                    <p class="empty-note">Somente página visitada, plataforma, clique em link de indicação, origem do acesso, dispositivo, navegador, sistema e um identificador anônimo do navegador. Sem IP, sem nome, sem e-mail e sem dado pessoal. Visitante só registra; só o administrador logado lê.</p>
+                </div>
             </section>
         </main>
     </div>
