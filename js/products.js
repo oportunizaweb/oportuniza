@@ -429,7 +429,7 @@ const products = [
         category: "casa",
         description: "Nota 4.7 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 39,28",
-        image: "https://http2.mlstatic.com/D_NQ_NP_668538-MLA96174844681_102026-O.webp",
+        image: "https://http2.mlstatic.com/D_NQ_NP_908409-MLA121811326262_122026-O.webp",
         link: "https://meli.la/2dZbsMw",
         featured: false
     },
@@ -489,7 +489,7 @@ const products = [
         category: "moda",
         description: "Nota 4.9 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 78,90",
-        image: "https://http2.mlstatic.com/D_NQ_NP_838002-MLB121601115708_122025-O-maio-transpassado-barriga-chapada-compressao-leve-modeladora.webp",
+        image: "https://http2.mlstatic.com/D_NQ_NP_880390-MLB111924718794_062026-O-maio-transpassado-barriga-chapada-compressao-leve-modeladora.webp",
         link: "https://meli.la/1ELs5VQ",
         featured: false
     },
