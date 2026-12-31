@@ -54,6 +54,6 @@ const platforms = [
             "Produtos selecionados com ofertas para suas compras online.",
         tags: ["Produtos", "Ofertas", "Compras online"],
         page: "ofertas/index.html",
-        featured: false
+        featured: true
     }
 ];
