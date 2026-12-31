@@ -379,7 +379,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.7 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 186,99",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_751824-MLA107241064747_022026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_718535-MLA118804344680_102026-O.webp",
         link: "https://meli.la/27rE3DX",
         featured: false
     },
@@ -389,7 +389,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.6 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 52,19",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_891831-MLB113299318759_062026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_658358-MLB118544229797_102026-O-microfone-lapela-redondo-sem-fio-duplo-ima-iphone-e-android.webp",
         link: "https://meli.la/2edZNXd",
         featured: false
     },
@@ -399,7 +399,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.6 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 74,90",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_725105-MLB109238074631_042026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_818035-MLB100277221586_122025-O-mini-gravador-de-voz-digital-8gb-ate-96h-discreto-espiao-usb.webp",
         link: "https://meli.la/1ePd9eL",
         featured: false
     },
@@ -409,7 +409,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.9 e +10mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 1.049,00",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_613277-MLA107276021677_022026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_904550-MLA100972962937_122025-O.webp",
         link: "https://meli.la/2bbCinH",
         featured: false
     },
@@ -419,7 +419,7 @@ const products = [
         category: "tecnologia",
         description: "Nota 4.8 e +500 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 281,06",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_617791-MLA107272981657_022026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_918858-MLA117319043234_102026-O.webp",
         link: "https://meli.la/28MD6Rg",
         featured: false
     },
@@ -429,7 +429,7 @@ const products = [
         category: "casa",
         description: "Nota 4.7 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 39,28",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_901815-MLA109229074891_042026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_668538-MLA96174844681_102026-O.webp",
         link: "https://meli.la/2dZbsMw",
         featured: false
     },
@@ -449,7 +449,7 @@ const products = [
         category: "casa",
         description: "Nota 4.8 e +1000 vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 50,99",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_907169-MLA104759957987_012026-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_881945-MLA113523297381_062026-O.webp",
         link: "https://meli.la/1fMp92X",
         featured: false
     },
@@ -479,7 +479,7 @@ const products = [
         category: "moda",
         description: "Nota 4.8 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 37,49",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_985891-MLB100001761789_122025-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_808519-MLA99627343204_122025-O.webp",
         link: "https://meli.la/1dJKAUS",
         featured: false
     },
@@ -509,7 +509,7 @@ const products = [
         category: "moda",
         description: "Nota 4.8 e +5mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 97,86",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_614221-MLB100001775797_122025-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_828534-MLB121862136521_112026-O-kit-3-bermuda-masculina-plus-size-tactel-elastano-academia.webp",
         link: "https://meli.la/1yXxB6U",
         featured: false
     },
@@ -539,7 +539,7 @@ const products = [
         category: "beleza",
         description: "Nota 4.8 e +50mil vendidos. O preço pode mudar — confira no Mercado Livre.",
         price: "R$ 89,90",
-        image: "https://http2.mlstatic.com/D_NQ_NP_2X_995589-MLA99578977155_122025-F.jpg",
+        image: "https://http2.mlstatic.com/D_NQ_NP_653169-MLA99851166997_112025-O.webp",
         link: "https://meli.la/14eTC5t",
         featured: false
     },
