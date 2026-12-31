@@ -188,4 +188,140 @@
             loadDashboard();
         }
     });
+
+    // Etapas 7 e 8: ranking, graficos e origem (mesmo periodo do dashboard).
+    var rankingSort = "views";
+    var charts = {};
+
+    function platformInfo() {
+        var info = {};
+        (typeof platforms !== "undefined" ? platforms : []).forEach(function (p) {
+            info[p.id] = { name: p.name, category: p.category };
+        });
+        return info;
+    }
+
+    function fetchEvents(callback) {
+        var since = new Date();
+        if (currentDays === 1) { since.setHours(0, 0, 0, 0); }
+        else { since.setDate(since.getDate() - (currentDays - 1)); since.setHours(0, 0, 0, 0); }
+        supabase.from("events")
+            .select("type, platform, visitor_id, source, device, browser, os, created_at")
+            .gte("created_at", since.toISOString())
+            .order("created_at", { ascending: true })
+            .limit(10000)
+            .then(function (result) { callback(result.error ? [] : (result.data || [])); });
+    }
+
+    function drawChart(id, type, labels, data, color) {
+        var canvas = document.getElementById(id);
+        if (!canvas || typeof Chart === "undefined") return;
+        if (charts[id]) charts[id].destroy();
+        charts[id] = new Chart(canvas, {
+            type: type,
+            data: { labels: labels, datasets: [{ data: data, backgroundColor: color, borderColor: color, fill: type === "line" ? false : true, tension: 0.3 }] },
+            options: { responsive: true, plugins: { legend: { display: type === "doughnut" } }, scales: type === "doughnut" ? {} : { y: { beginAtZero: true, ticks: { precision: 0 } } } }
+        });
+    }
+
+    function loadRankingAndCharts() {
+        fetchEvents(function (rows) {
+            var info = platformInfo();
+            var stats = {};
+            rows.forEach(function (r) {
+                if (!r.platform || !info[r.platform]) return;
+                if (!stats[r.platform]) stats[r.platform] = { views: 0, clicks: 0 };
+                if (r.type === "pageview") stats[r.platform].views++;
+                if (r.type === "click") stats[r.platform].clicks++;
+            });
+            var list = Object.keys(info).map(function (id) {
+                var st = stats[id] || { views: 0, clicks: 0 };
+                return { id: id, name: info[id].name, category: info[id].category,
+                    views: st.views, clicks: st.clicks,
+                    rate: st.views ? Math.round((st.clicks / st.views) * 100) : 0 };
+            });
+            list.sort(function (a, b) { return b[rankingSort] - a[rankingSort]; });
+            document.getElementById("ranking-body").innerHTML = list.map(function (p, i) {
+                return "<tr><td>" + (i + 1) + "</td><td>" + p.name + "</td><td>" + p.category +
+                    "</td><td>" + p.views + "</td><td>" + p.clicks + "</td><td>" + p.rate + "%</td></tr>";
+            }).join("");
+            document.getElementById("ranking-note").textContent = rows.length
+                ? "Ranking do período selecionado no Dashboard."
+                : "Ainda sem acessos registrados neste período.";
+
+            var days = [], byDay = {};
+            for (var d = currentDays - 1; d >= 0; d--) {
+                var date = new Date(); date.setDate(date.getDate() - d);
+                var key = date.toISOString().slice(0, 10);
+                days.push(key.slice(8, 10) + "/" + key.slice(5, 7));
+                byDay[key] = { visitors: {}, views: 0, clicks: 0 };
+            }
+            var byCategory = {};
+            rows.forEach(function (r) {
+                var key = (r.created_at || "").slice(0, 10);
+                if (byDay[key]) {
+                    if (r.type === "pageview") { byDay[key].views++; if (r.visitor_id) byDay[key].visitors[r.visitor_id] = true; }
+                    if (r.type === "click") byDay[key].clicks++;
+                }
+                if (r.type === "pageview" && r.platform && info[r.platform]) {
+                    var cat = info[r.platform].category;
+                    byCategory[cat] = (byCategory[cat] || 0) + 1;
+                }
+            });
+            var keys = Object.keys(byDay);
+            drawChart("chart-visitors", "line", days, keys.map(function (k) { return Object.keys(byDay[k].visitors).length; }), "#2463eb");
+            drawChart("chart-pageviews", "bar", days, keys.map(function (k) { return byDay[k].views; }), "#13a879");
+            drawChart("chart-clicks", "bar", days, keys.map(function (k) { return byDay[k].clicks; }), "#1749bd");
+            drawChart("chart-categories", "doughnut", Object.keys(byCategory),
+                Object.keys(byCategory).map(function (k) { return byCategory[k]; }),
+                ["#2463eb", "#13a879", "#1749bd", "#647084", "#7c3aed", "#f59e0b"]);
+        });
+    }
+
+    function fillList(id, counts) {
+        var keys = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; });
+        document.getElementById(id).innerHTML = keys.length
+            ? keys.map(function (k) {
+                return '<div class="stat-row"><span>' + k + "</span><strong>" + counts[k] + "</strong></div>";
+            }).join("")
+            : '<p class="empty-note">Sem dados no período.</p>';
+    }
+
+    function loadOrigin() {
+        fetchEvents(function (rows) {
+            var views = rows.filter(function (r) { return r.type === "pageview"; });
+            var count = function (field) {
+                var counts = {};
+                views.forEach(function (r) {
+                    var value = r[field] || "não informado";
+                    counts[value] = (counts[value] || 0) + 1;
+                });
+                return counts;
+            };
+            fillList("origin-list", count("source"));
+            fillList("device-list", count("device"));
+            fillList("browser-list", count("browser"));
+            fillList("os-list", count("os"));
+            document.getElementById("origin-note").textContent = views.length
+                ? "Origem e dispositivos do período selecionado no Dashboard."
+                : "Ainda sem acessos registrados neste período.";
+        });
+    }
+
+    document.querySelectorAll(".ranking-sort").forEach(function (button) {
+        button.addEventListener("click", function () {
+            document.querySelectorAll(".ranking-sort").forEach(function (item) { item.classList.remove("active"); });
+            button.classList.add("active");
+            rankingSort = button.getAttribute("data-sort");
+            loadRankingAndCharts();
+        });
+    });
+
+    document.querySelectorAll(".nav-item[data-section]").forEach(function (button) {
+        button.addEventListener("click", function () {
+            var section = button.getAttribute("data-section");
+            if (section === "ranking") loadRankingAndCharts();
+            if (section === "origem") loadOrigin();
+        });
+    });
 })();

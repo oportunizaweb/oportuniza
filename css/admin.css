@@ -209,3 +209,21 @@ body {
 
 .indicator-card span { display: block; color: var(--texto-secundario); font-size: 14px; margin-bottom: 8px; }
 .indicator-card strong { font-size: 28px; }
+
+.table-wrap { overflow-x: auto; margin-bottom: 12px; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.data-table th, .data-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--borda); }
+.data-table th { color: var(--texto-secundario); font-size: 13px; text-transform: uppercase; }
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.chart-card { border: 1px solid var(--borda); border-radius: 14px; padding: 18px; background: var(--branco); }
+.chart-card h2 { font-size: 16px; margin: 0 0 14px; }
+
+.stat-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--borda); font-size: 15px; }
+.stat-row:last-child { border-bottom: 0; }

@@ -102,10 +102,33 @@
                 <p class="empty-note">Plataformas cadastradas serão listadas aqui a partir do platforms.js.</p>
             </section>
             <section id="section-ranking" class="panel-section" hidden>
-                <p class="empty-note">Ranking e gráficos entram na Etapa 7.</p>
+                <div class="period-filter" role="group" aria-label="Ordenar ranking">
+                    <button type="button" class="period-button ranking-sort active" data-sort="views">Mais visualizadas</button>
+                    <button type="button" class="period-button ranking-sort" data-sort="clicks">Mais cliques</button>
+                    <button type="button" class="period-button ranking-sort" data-sort="rate">Melhor taxa</button>
+                </div>
+                <div class="table-wrap">
+                    <table class="data-table">
+                        <thead><tr><th>#</th><th>Plataforma</th><th>Categoria</th><th>Visualizações</th><th>Cliques</th><th>Taxa</th></tr></thead>
+                        <tbody id="ranking-body"></tbody>
+                    </table>
+                </div>
+                <p id="ranking-note" class="empty-note"></p>
+                <div class="charts-grid">
+                    <div class="chart-card"><h2>Visitantes por dia</h2><canvas id="chart-visitors"></canvas></div>
+                    <div class="chart-card"><h2>Visualizações por dia</h2><canvas id="chart-pageviews"></canvas></div>
+                    <div class="chart-card"><h2>Cliques por dia</h2><canvas id="chart-clicks"></canvas></div>
+                    <div class="chart-card"><h2>Acessos por categoria</h2><canvas id="chart-categories"></canvas></div>
+                </div>
             </section>
             <section id="section-origem" class="panel-section" hidden>
-                <p class="empty-note">Origem dos acessos e dispositivos entram na Etapa 8.</p>
+                <div class="charts-grid">
+                    <div class="chart-card"><h2>Origem dos visitantes</h2><div id="origin-list"></div></div>
+                    <div class="chart-card"><h2>Dispositivos</h2><div id="device-list"></div></div>
+                    <div class="chart-card"><h2>Navegadores</h2><div id="browser-list"></div></div>
+                    <div class="chart-card"><h2>Sistemas</h2><div id="os-list"></div></div>
+                </div>
+                <p id="origin-note" class="empty-note"></p>
             </section>
             <section id="section-configuracoes" class="panel-section" hidden>
                 <p class="empty-note">Configurações do painel.</p>
@@ -116,6 +139,7 @@
     <p id="loading-view" class="loading">Carregando…</p>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
     <script src="../js/platforms.js"></script>
     <script src="../js/supabase-config.js"></script>
     <script src="../js/admin.js"></script>
